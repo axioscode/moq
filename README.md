@@ -44,6 +44,8 @@ moq [flags] source-dir interface [interface2 [interface3 [...]]]
     	build tags string to add to the generated files. For more information about build tags, see 'go help buildconstraint'
   -version
     	show the version for moq
+  -with-require-calls
+    	generate functions to check that all non-nil mock methods were called
   -with-resets
     	generate functions to facilitate resetting calls made to a mock
 Specifying an alias for the mock is also supported with the format 'interface:alias'

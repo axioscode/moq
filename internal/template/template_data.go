@@ -10,14 +10,15 @@ import (
 
 // Data is the template data used to render the Moq template.
 type Data struct {
-	PkgName         string
-	SrcPkgQualifier string
-	Imports         []*registry.Package
-	Mocks           []MockData
-	StubImpl        bool
-	SkipEnsure      bool
-	WithResets      bool
-	BuildTag        string
+	PkgName          string
+	SrcPkgQualifier  string
+	Imports          []*registry.Package
+	Mocks            []MockData
+	StubImpl         bool
+	SkipEnsure       bool
+	WithResets       bool
+	BuildTag         string
+	WithRequireCalls bool
 }
 
 // MocksSomeMethod returns true of any one of the Mocks has at least 1
